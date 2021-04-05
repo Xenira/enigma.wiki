@@ -1,0 +1,19 @@
+* Starter / Scout
+** 3 Rooms
+*** Bridge (Free layout)
+*** Engineering (2x2)
+*** 1 Free
+
+* Small Cargo
+** 4 Rooms
+*** Bridge (Free layout)
+*** Engineering (4 * 2)
+*** 2 x Cargo (2 x 2)
+
+* Cargo
+** 4 Rooms
+*** Bridge (Free layout)
+*** Engineering (4 * 2)
+*** 2 x Cargo (2 x 2)
+*** 1 x Cargo (3 x 3)
+*** 1 Free
