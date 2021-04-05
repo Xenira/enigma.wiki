@@ -1,1 +1,1 @@
-home[Home]
+link:./home[Home]
